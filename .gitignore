@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw NBA datasets
+data/raw/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+coverage/
