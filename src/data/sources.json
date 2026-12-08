@@ -1,0 +1,58 @@
+[
+  {
+    "id": "s1",
+    "author": "Schuhmann, John.",
+    "title": "\u201cNBA\u2019s 3-Point Revolution: How 1 Shot Is Changing the Game.\u201d NBA.com, October 14, 2021. ",
+    "url": "https://www.nba.com/news/3-point-era-nba-75",
+    "note": "Located; intended for historical shot-selection claims."
+  },
+  {
+    "id": "s2",
+    "author": "Skinner, Brian.",
+    "title": "\u201cThe Problem of Shot Selection in Basketball.\u201d PLOS ONE 7(1), 2012. ",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0030776",
+    "note": "Located; a theoretical shot-selection model, not a trial of moving the line."
+  },
+  {
+    "id": "s3",
+    "author": "Neiman, Tal, and Yonatan Loewenstein.",
+    "title": "\u201cSpatial Generalization in Operant Learning: Lessons from Professional Basketball.\u201d PLOS Computational Biology 10(5), 2014. ",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003623",
+    "note": "Located; its main subject is learning and shot allocation. Check the essay\u2019s distance interpretation against the actual analysis."
+  },
+  {
+    "id": "s4",
+    "author": "Romanowich, Paul, Jason Bourret, and Timothy R. Vollmer.",
+    "title": "\u201cFurther Analysis of the Matching Law to Describe Two- and Three-Point Shot Allocation by Professional Basketball Players.\u201d Journal of Applied Behavior Analysis 40(2), 2007. ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1885414/",
+    "note": "Located; historical observational evidence with a selected player sample."
+  },
+  {
+    "id": "s5",
+    "author": "Aldridge, David.",
+    "title": "\u201cBroad Sweep of NBA Illustrates Game\u2019s Transition.\u201d NBA.com, December 26, 2016. ",
+    "url": "https://www.nba.com/news/morning-tip-evolution-and-state-nba-game",
+    "note": "Located; qualitative strategic context."
+  },
+  {
+    "id": "s6",
+    "author": "Bonnstetter, Max.",
+    "title": "\u201cThe NBA\u2019s Modern Style of Play and Increased Reliance on the 3-point Shot: Impact on NBA Fan Engagement.\u201d Medium, May 23, 2021. ",
+    "url": "https://maxhoops.medium.com/the-nbas-modern-style-of-play-and-increased-reliance-on-the-3-point-shot-impact-on-nba-fan-c1f3cbb66429",
+    "note": "Located; describes convenience sampling through social media. Do not treat its responses as a population estimate."
+  },
+  {
+    "id": "s7",
+    "author": "Goldsberry, Kirk.",
+    "title": "\u201cThe NBA Is Obsessed with 3s, So Let\u2019s Finally Fix the Thing.\u201d ESPN, April 30, 2019. ",
+    "url": "https://www.espn.com/nba/story/_/id/26633540/the-nba-obsessed-3s-let-fix-thing",
+    "note": "Direct access was blocked during planning; numerical details remain pending original-source verification."
+  },
+  {
+    "id": "s8",
+    "author": "Contreras Garc\u00eda, Jos\u00e9 Miguel, and Elena Molina Portillo.",
+    "title": "\u201cImmediate Disruption and Long-Term Tactical Adaptation after the Three-Point Line Extension in EuroLeague Basketball: A Segmented Longitudinal Analysis, 2007\u20132026.\u201d Journal of Sports Sciences, online August 24, 2026. ",
+    "url": "https://doi.org/10.1080/02640414.2026.2722815",
+    "note": "Located; final citation lists volume 44(21), pages 2970\u20132980. Its abstract reports temporary volume reduction followed by recovery, with caution about only three pre-change seasons. Full methods and data reproduction remain future work."
+  }
+]
