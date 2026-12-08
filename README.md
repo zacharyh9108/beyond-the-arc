@@ -10,7 +10,18 @@ A static React/TypeScript MVP exploring an experimental 26-foot NBA three-point 
 - `npm run preview` — preview at `/beyond-the-arc/`
 - `npx vitest run` — calculation, aggregate integrity, rendering, links, and built-entry checks (build first for the page checks)
 
-The existing Vite base `/beyond-the-arc/` is preserved. Build output contains directory index files for direct visits and reloads on GitHub Pages; no rewrite server or live API is required. No GitHub configuration or deployment was performed.
+The existing Vite base `/beyond-the-arc/` is preserved. Build output contains directory index files for direct visits and reloads on GitHub Pages; no rewrite server or live API is required. The deployment workflow publishes only the production `dist/` directory, never the source tree.
+
+## GitHub Pages deployment
+
+1. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+2. Commit and push the project changes, including `.github/workflows/deploy.yml`, to `master`.
+3. In **Actions**, open **Deploy to GitHub Pages** and wait for the build and deploy jobs to succeed. You can also start it with **Run workflow** on `master`.
+4. Visit https://zacharyh9108.github.io/beyond-the-arc/.
+
+The workflow uses Node.js 22, installs the lockfile dependencies with `npm ci`, builds the app, runs the existing checks, and uploads only `dist/`. Pages deployment uses the built-in GitHub token; no personal access token is needed. The local JSON datasets must remain committed, but Python and raw parquet data are not needed for deployment. Do not select branch-based publishing of the repository root: its `index.html` references uncompiled TypeScript.
+
+If the default branch changes, update the workflow's `push.branches` setting. The Vite base is configured for this repository's `/beyond-the-arc/` URL. Direct links to individual pages work through the generated directory index files.
 
 ## Pages
 
